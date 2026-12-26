@@ -12,8 +12,8 @@
   "name":"obj_level",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objetos",
-    "path":"folders/Objetos.yy",
+    "name":"jogo",
+    "path":"folders/Objetos/jogo.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -1,4 +1,4 @@
 /// @description
 
 
-room_goto_next();
+room_goto(rm_jogo);

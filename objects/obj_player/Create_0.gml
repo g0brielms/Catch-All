@@ -1,5 +1,5 @@
 /// @description
 
-vel=5;
+vel=3;
 
 

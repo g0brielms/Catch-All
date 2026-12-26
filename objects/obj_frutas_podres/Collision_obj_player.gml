@@ -3,5 +3,6 @@
 
 global.pontos-=1
 
+audio_play_sound(sm_perder_ponto,1,0)
 
 instance_destroy();

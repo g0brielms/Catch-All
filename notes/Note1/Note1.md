@@ -1,8 +1,9 @@
-criar as sprites direitinhas
+1.1 criar as sprites direitinhas FEITO
 
-montar os cenarios e a tela inicial
+1.2 montar os cenarios e a tela inicial FEITO
 
-criar os soms
+1.3 criar os soms
+
 
 
 

@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"sm_ganhar_ponto",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":0.33464852,
+  "exportDir":"",
+  "name":"sm_ganhar_ponto",
+  "parent":{
+    "name":"Sons",
+    "path":"folders/Sons.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"sm_ganhar_ponto.wav",
+  "volume":0.21,
+}

@@ -5,21 +5,21 @@
   "bbox_bottom":21,
   "bbox_left":0,
   "bbox_right":21,
-  "bbox_top":0,
+  "bbox_top":2,
   "collisionKind":1,
   "collisionTolerance":0,
   "DynamicTexturePage":false,
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"f7915350-d195-4e6f-8fde-6838530e1974","name":"f7915350-d195-4e6f-8fde-6838530e1974","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"8a1a13a1-7e67-4a6a-b033-c2ad2b5d4b03","name":"8a1a13a1-7e67-4a6a-b033-c2ad2b5d4b03","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":22,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"4deeb917-0282-4e1b-a1cc-fe1ff70a330d","blendMode":0,"displayName":"default","isLocked":false,"name":"4deeb917-0282-4e1b-a1cc-fe1ff70a330d","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"818a496c-ff38-45db-b0d5-e83ead98e891","blendMode":0,"displayName":"default","isLocked":false,"name":"818a496c-ff38-45db-b0d5-e83ead98e891","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_frutas_podres",
   "nineSlice":null,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"f7915350-d195-4e6f-8fde-6838530e1974","path":"sprites/spr_frutas_podres/spr_frutas_podres.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"a4a8428c-a832-48f4-bcfd-e62a2596963f","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"8a1a13a1-7e67-4a6a-b033-c2ad2b5d4b03","path":"sprites/spr_frutas_podres/spr_frutas_podres.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"20a962e4-2efb-49d0-9614-1a218eb6e348","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
