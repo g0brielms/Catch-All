@@ -44,8 +44,8 @@
   },
   "origin":4,
   "parent":{
-    "name":"botoes",
-    "path":"folders/Sprites/botoes.yy",
+    "name":"Sprites",
+    "path":"folders/Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
