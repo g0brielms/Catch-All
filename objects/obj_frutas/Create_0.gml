@@ -1,4 +1,4 @@
 /// @description
 
 
-vspeed+=1;
+vspeed+=global.velocidades_cair[global.level];

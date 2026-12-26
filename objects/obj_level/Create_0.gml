@@ -1,5 +1,6 @@
 /// @description
+randomise()
 
+alarm[0] = 60;
 
-alarm[0] =60
-
+alarm[1] = 60;

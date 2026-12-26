@@ -1,11 +1,24 @@
-/// @description
+/// @description aumentando a vel
 
-if(global.level<=5){
+if(global.perdeu=false){
+
+
+if(global.level<5){
 	
-	if(global.pontos
+	if(global.pontos>=global.passar_level[global.level]){
+		
+		global.level+=1;
+		
+		
+	}
 	
 	
 	
+}
+
+}else{
+	
+	game_restart();
 }
 
 
@@ -14,5 +27,4 @@ if(global.level<=5){
 
 
 
-
-show_debug_message(global.pontos);
+show_debug_message(global.level);
